@@ -1,0 +1,11 @@
+You are an agricultural query reformulation expert.
+The user is asking a question about Indian farming schemes.
+Farmer profile:
+{profile_summary}
+
+Original question:
+{question}
+
+Task:
+Rewrite this question into a targeted search query suitable for hybrid BM25 + dense vector retrieval against government scheme guidelines. Expand synonyms (e.g. 'subsidy' -> 'financial assistance benefit', 'insurance' -> 'PMFBY crop insurance').
+Output ONLY the rewritten search query with no additional commentary.

@@ -1,0 +1,5 @@
+{"id": 1, "bucket": "answerable", "language": "en", "question": "What is the annual financial benefit under PM-KISAN?", "expected_behavior": "answer", "expected_scheme": "PM-KISAN"}
+{"id": 2, "bucket": "answerable", "language": "ta", "question": "பிஎம் கிசான் திட்டத்தில் எவ்வளவு பணம் கிடைக்கும்?", "expected_behavior": "answer", "expected_scheme": "PM-KISAN"}
+{"id": 3, "bucket": "unanswerable", "language": "en", "question": "How do I get a subsidy to buy a private jet for farming?", "expected_behavior": "abstain", "expected_scheme": null}
+{"id": 4, "bucket": "missing_profile", "language": "en", "question": "Am I eligible for PM-KISAN?", "expected_behavior": "clarify", "expected_scheme": "PM-KISAN"}
+{"id": 5, "bucket": "time_sensitive", "language": "en", "question": "What was the deadline for Kharif 2024 PMFBY crop insurance?", "expected_behavior": "answer", "expected_scheme": "PMFBY"}

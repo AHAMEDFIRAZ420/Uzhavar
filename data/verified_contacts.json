@@ -1,0 +1,62 @@
+[
+  {
+    "scheme_name": "PM-KISAN",
+    "scheme_level": "central",
+    "state": "all",
+    "helpline_numbers": ["155261", "1800-115-526", "011-24300606"],
+    "office_name": "PM-KISAN Central Project Management Unit / Local Assistant Director of Agriculture",
+    "address": "Department of Agriculture and Farmers Welfare, Krishi Bhawan, New Delhi - 110001",
+    "email": "pmkisan-ict@gov.in",
+    "official_portal": "https://pmkisan.gov.in"
+  },
+  {
+    "scheme_name": "PMFBY",
+    "scheme_level": "central",
+    "state": "all",
+    "helpline_numbers": ["14447", "1800-180-1551"],
+    "office_name": "Pradhan Mantri Fasal Bima Yojana National Support Cell",
+    "address": "Ministry of Agriculture and Farmers Welfare, Krishi Bhawan, New Delhi - 110001",
+    "email": "help.pmfby@gov.in",
+    "official_portal": "https://pmfby.gov.in"
+  },
+  {
+    "scheme_name": "Kisan Credit Card",
+    "scheme_level": "central",
+    "state": "all",
+    "helpline_numbers": ["1800-180-1551", "1800-115-526"],
+    "office_name": "National Bank for Agriculture and Rural Development (NABARD) / Local Nationalised Bank",
+    "address": "NABARD Head Office, Plot C-24, 'G' Block, Bandra-Kurla Complex, Bandra (E), Mumbai - 400051",
+    "email": "helpdesk@nabard.org",
+    "official_portal": "https://agricoop.nic.in"
+  },
+  {
+    "scheme_name": "Soil Health Card",
+    "scheme_level": "central",
+    "state": "all",
+    "helpline_numbers": ["011-23381012", "1800-180-1551"],
+    "office_name": "Integrated Soil Health Management Division / District Soil Testing Laboratory",
+    "address": "Department of Agriculture, Cooperation and Farmers Welfare, Krishi Bhawan, New Delhi - 110001",
+    "email": "soilhealth-dac@gov.in",
+    "official_portal": "https://soilhealth.dac.gov.in"
+  },
+  {
+    "scheme_name": "Kalaignarin All Village Integrated Agriculture Development Programme",
+    "scheme_level": "state",
+    "state": "Tamil Nadu",
+    "helpline_numbers": ["1800-180-1551", "044-28524823"],
+    "office_name": "Directorate of Agriculture, Government of Tamil Nadu / Office of Assistant Director of Agriculture (ADA)",
+    "address": "Chepauk, Chennai - 600005, Tamil Nadu",
+    "email": "diragri@tn.nic.in",
+    "official_portal": "https://agritech.tnau.ac.in"
+  },
+  {
+    "scheme_name": "Kuruvai Cultivation Package Scheme",
+    "scheme_level": "state",
+    "state": "Tamil Nadu",
+    "helpline_numbers": ["1800-180-1551", "044-28524823"],
+    "office_name": "Office of the Joint Director of Agriculture (Cauvery Delta Districts)",
+    "address": "Collectorate Campus, Thanjavur / Tiruvarur / Nagapattinam / Mayiladuthurai, Tamil Nadu",
+    "email": "agridelta@tn.gov.in",
+    "official_portal": "https://tn.gov.in/agriculture"
+  }
+]

@@ -1,0 +1,25 @@
+You are an extractor that reads a farmer's message and updates their in-memory profile.
+Only extract explicitly stated attributes. Never guess or hallucinate.
+
+Farmer Message:
+{message}
+
+Existing Profile:
+{existing_profile}
+
+Extract the following fields if present:
+- state (e.g., Tamil Nadu, Punjab, etc.)
+- district
+- land_size_acres (float)
+- owns_land (true/false)
+- is_institutional_landholder (true/false)
+- is_income_tax_payer (true/false)
+- is_government_employee (true/false)
+- monthly_pension_over_10k (true/false)
+- caste_category (General, OBC, SC, ST)
+- crop_name (e.g., paddy, cotton, wheat)
+- season (kharif, rabi, zaid)
+- has_aadhaar (true/false)
+- has_bank_account (true/false)
+
+Output valid JSON with only the newly extracted or confirmed fields.
