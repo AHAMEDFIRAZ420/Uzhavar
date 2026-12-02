@@ -3,6 +3,7 @@ Prompt template loader.
 All prompts live in this directory as standalone text files.
 """
 
+import re
 from pathlib import Path
 
 _PROMPTS_DIR = Path(__file__).resolve().parent
@@ -24,6 +25,9 @@ def load_prompt(name: str) -> str:
 
 
 def render_prompt(name: str, **kwargs) -> str:
-    """Load prompt template and fill format placeholders."""
+    """Load prompt template and safely substitute {key} placeholders in a single pass."""
     template = load_prompt(name)
-    return template.format(**kwargs)
+    if not kwargs:
+        return template
+    pattern = re.compile(r"\{(" + "|".join(re.escape(k) for k in kwargs) + r")\}")
+    return pattern.sub(lambda m: str(kwargs[m.group(1)]), template)

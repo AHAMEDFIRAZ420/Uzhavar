@@ -84,6 +84,7 @@ class Settings(SettingsBase):
     VERIFIED_CONTACTS_PATH: Path = Path(__file__).resolve().parent.parent / "data" / "verified_contacts.json"
     SAMPLE_CHUNKS_PATH: Path = Path(__file__).resolve().parent.parent / "data" / "processed" / "sample_chunks.jsonl"
     PROMPTS_DIR: Path = Path(__file__).resolve().parent / "prompts"
+    ADMIN_API_TOKEN: Optional[str] = None
 
     # LLM Configuration
     LLM_PROVIDER: Literal["mock", "gemini", "openai", "ollama"] = "mock"

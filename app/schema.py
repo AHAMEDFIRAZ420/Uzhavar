@@ -130,7 +130,7 @@ class EligibilityCheckItem(BaseModel):
 
 
 class SourceItem(BaseModel):
-    chunk_id: str
+    chunk_id: Optional[str] = None
     title: str
     url: str
     updated: str
@@ -145,6 +145,7 @@ class ConfidenceLevel(str, Enum):
 class ChatRequest(BaseModel):
     session_id: str
     message: str
+    language: Optional[str] = None
 
 
 class ChatResponse(BaseModel):
@@ -156,6 +157,39 @@ class ChatResponse(BaseModel):
     trace: List[str] = Field(default_factory=list)
 
 
+class SessionProfileResponse(BaseModel):
+    session_id: str
+    profile: Dict[str, Any] = Field(default_factory=dict)
+
+
+class IngestRequest(BaseModel):
+    jsonl_path: Optional[str] = None
+    urls: List[str] = Field(default_factory=list)
+    scheme_name: Optional[str] = None
+    scheme_level: SchemeLevel = SchemeLevel.CENTRAL
+    state: str = "all"
+
+
+class IngestResponse(BaseModel):
+    status: str
+    chunks_indexed: int
+    collection: str
+
+
+class GradeResult(BaseModel):
+    is_relevant: bool = False
+    relevant_chunk_ids: List[str] = Field(default_factory=list)
+    score: float = 0.0
+    reason: str = ""
+
+
+class VerificationResult(BaseModel):
+    all_supported: bool = False
+    supported_sentences: List[str] = Field(default_factory=list)
+    unsupported_sentences: List[str] = Field(default_factory=list)
+    verified_answer: str = ""
+
+
 class GraphState(TypedDict, total=False):
     question: str
     session_id: str
@@ -165,8 +199,12 @@ class GraphState(TypedDict, total=False):
     rewritten_query: str
     chunks: List[Dict[str, Any]]
     graded: bool
+    grade_status: str  # good | weak | still_weak | nothing
+    grade_score: float
     retries: int
     web_fallback_used: bool
+    verify_retries: int
+    verified_ok: bool
     answer: str
     confidence: str
     eligibility: List[Dict[str, Any]]
