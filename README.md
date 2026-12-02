@@ -1,4 +1,4 @@
-# 🌾 Uzhavar (உழவர் / KisanSaathi)
+#  Uzhavar (உழவர்)
 
 **A Self-Aware RAG Assistant for Indian Farmer Schemes (English & Tamil)**
 
